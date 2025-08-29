@@ -1,0 +1,45 @@
+.productos{
+    margin-top: 30px;
+}
+.productos h3{
+    margin-top: 15px;
+}
+.productos{
+    justify-content: center;
+    max-width: 600px;
+    margin: auto;
+    display: inline-block;
+    margin-top: 10px;
+}
+.productos img{
+    width: 170px;
+    height: auto;
+    display: inline;
+    display: inline-block;
+    border: 1px solid rgb(255, 211, 206);
+    border-radius: 3px;
+    padding: 40px 20px;
+    margin-top: 10px;
+}
+.Women{
+    background-color: rgb(255, 194, 228);
+    color: rgb(7, 7, 7);
+    font-weight: 600;
+}
+
+.Jackets{
+    background-color: rgb(248, 170, 220);
+    color: rgb(5, 5, 5);
+    font-weight: 600;
+}
+
+.Shoes {
+     background-color: rgb(248, 170, 220);
+    color: rgb(5, 5, 5);
+    font-weight: 600;
+}
+.Beauty{
+     background-color: rgb(248, 170, 220);
+    color: rgb(5, 5, 5);
+    font-weight: 600;
+}
